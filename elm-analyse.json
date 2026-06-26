@@ -1,0 +1,23 @@
+{
+    "checks": {
+        "BooleanCase": false,
+        "DropConcatOfLists": false,
+        "DropConsOfItemAndList": false,
+        "NoUncurriedPrefix": false,
+        "MapNothingToNothing": false,
+        "SingleFieldRecord": false,
+        "UnnecessaryListConcat": false,
+        "UnnecessaryPortModule": false,
+        "UnusedImport": false,
+        "UnusedImportAlias": false,
+        "UnusedImportedVariable": false,
+        "UnusedPatternVariable": false,
+        "UnusedTopLevel": false,
+        "UnusedTypeAlias": false,
+        "UnusedValueConstructor": false,
+        "UnusedVariable": false,
+        "UseConsOverConcat": false,
+        "MissingTypeAnnotation": false
+    },
+    "excludedPaths": []
+}
